@@ -1,0 +1,227 @@
+﻿@page "/"
+@page "/cadastro"
+@page "/cadastro/{Id:int}"
+
+@attribute [Authorize]
+
+@using Microsoft.AspNetCore.Authorization
+@using NovoControle.Components.Models
+@inject MaquinaService MaquinaService
+@using NovoControle.Services
+@inject ISnackbar Snackbar
+
+<MudText Typo="Typo.h4">
+    Cadastro de Equipamento
+</MudText>
+
+<MudPaper Class="pa-4">
+
+    <MudText Typo="Typo.h6">
+        Tipo do Equipamento
+    </MudText>
+
+    <div class="tipo-equipamento">
+    <MudRadioGroup T="string"
+                   @bind-Value="maquina.Tipo">
+
+        <MudRadio Value="@("Desktop")">
+            Desktop
+        </MudRadio>
+
+        <MudRadio Value="@("ThinClient")">
+            Thin Client
+        </MudRadio>
+
+        <MudRadio Value="@("Notebook")">
+            Notebook
+        </MudRadio>
+
+    </MudRadioGroup>
+    </div>
+
+</MudPaper>
+
+<MudForm @ref="_form">
+    <MudGrid>
+
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Patrimônio"
+                          Required="true"
+                          RequiredError="Patrimônio é obrigatório"
+                          @bind-Value="maquina.Patrimonio" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Hostname"
+                          Required="true"
+                          RequiredError="Hostname é obrigatório"
+                          @bind-Value="maquina.Hostname" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="ServiceTag"
+                          Required="true"
+                          RequiredError="ServiceTag é obrigatório"
+                          @bind-Value="maquina.ServiceTag" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Setor"
+                          Required="true"
+                          RequiredError="Setor é obrigatório"
+                          @bind-Value="maquina.Setor" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+        <MudTextField Label="Modelo"
+                  Required="true"
+                  RequiredError="Modelo é obrigatório"
+                  @bind-Value="maquina.Modelo" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Unidade"
+                          Required="true"
+                          RequiredError="Unidade é obrigatório"
+                          @bind-Value="maquina.Unidade" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Usuário"
+                          Required="true"
+                          RequiredError="Usuário é obrigatório"
+                          @bind-Value="maquina.Usuario" />
+        </MudItem>
+
+
+        <MudItem xs"12" mds="6">
+            <MudNumericField T="int"
+                             Label="Quantidade de Monitores"
+                             @bind-Value="maquina.QuantidadeMonitores"
+                             Min="0"
+                             Max="2"
+                             Step="1"
+                             Variant="Variant.Outlined" />
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudTextField Label="Observação"
+                          @bind-Value="maquina.Observacao" />
+        </MudItem>
+
+
+        @* <MudTextField Label="Analista"
+                  Required="true"
+                  RequiredError="Analista é obrigatório"
+                  @bind-Value="maquina.Analista" /> *@
+
+        <MudItem xs"12" mds="6">
+            <MudSelect T="string"
+                       MultiSelection="true"
+                       SelectAll="true"
+                       SelectAllText="Selecione os acessórios"
+                       @bind-SelectedValues="_options"
+                       MultiSelectionTextFunc="@(new Func<IReadOnlyList<string>, string>(GetMultiSelectionText))"
+                       Label="Acessórios"
+                       AdornmentIcon="@Icons.Material.Filled.Search">
+
+                @foreach (var acessorio in _acessorios)
+                {
+                    <MudSelectItem T="string" Value="@acessorio">
+                        @acessorio
+                    </MudSelectItem>
+                }
+
+            </MudSelect>
+        </MudItem>
+
+        <MudItem xs"12" mds="6">
+            <MudSwitch Label="Ativo"
+                       Color="Color.Success"
+                       @bind-Value="maquina.Ativo" />
+        </MudItem>
+    </MudGrid>
+</MudForm>
+
+
+<MudButton Color="Color.Primary"
+           Variant="Variant.Filled"
+           OnClick="Salvar">
+
+    Salvar
+
+</MudButton>
+
+
+@code
+{
+
+    [Parameter]
+    public int? Id { get; set; }
+
+    private MudForm? _form;
+
+    private Maquina maquina = new();
+
+    private async Task Salvar()
+    {
+        await _form!.ValidateAsync();
+
+        if (!_form.IsValid)
+            return;
+
+        maquina.Acessorios = string.Join(", ", _options);
+
+        try
+        {
+            if (Id.HasValue)
+            {
+                await MaquinaService.Atualizar(maquina);
+            }
+            else
+            {
+                await MaquinaService.Adicionar(maquina);
+            }
+
+            Snackbar.Add(
+                "Equipamento cadastrado com sucesso!",
+                Severity.Success);
+
+            maquina = new();
+        }
+        catch (Exception ex)
+        {
+            Snackbar.Add(
+                ex.Message,
+                Severity.Error);
+        }
+    }
+
+    protected override async Task OnParametersSetAsync()
+    {
+        if (Id.HasValue)
+        {
+            var equipamento = await MaquinaService.ObterPorId(Id.Value);
+
+            if (equipamento != null)
+                maquina = equipamento;
+        }
+    }
+
+
+    private string _value = string.Empty;
+
+    private IReadOnlyCollection<string> _options = Array.Empty<string>();
+
+    private readonly string[] _acessorios =
+    [
+        "WEBCAM", "HEADSET"
+    ];
+
+    private static string GetMultiSelectionText(IReadOnlyList<string> selectedValues)
+    {
+        return $"{selectedValues.Count} acessório{(selectedValues.Count != 1 ? "s" : "")} selecionado{(selectedValues.Count != 1 ? "s" : "")}";
+    }
+
+}

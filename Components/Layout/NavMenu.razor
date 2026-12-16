@@ -1,0 +1,71 @@
+﻿@using Microsoft.AspNetCore.Components.Authorization
+<div class="menu-container">
+
+    <div class="sidebar-header">
+
+        <img src="imagens/bracell_logo_FA.png"
+             class="logo-bracell"
+             alt="Bracell" />
+
+        <div class="titulo-sistema">
+            Controle de Ativos
+        </div>
+
+    </div>
+
+
+    <input type="checkbox"
+           title="Navigation menu"
+           class="navbar-toggler" />
+
+    <div class="nav-scrollable"
+         onclick="document.querySelector('.navbar-toggler').click()">
+
+        <nav class="flex-column">
+
+            <AuthorizeView>
+
+                <Authorized>
+                    <div class="nav-item">
+                        <NavLink class="nav-link" href="./cadastro">
+                            Cadastro
+                        </NavLink>
+                    </div>
+
+                    <div class="nav-item">
+                        <NavLink class="nav-link" href="./consulta">
+                            Consulta
+                        </NavLink>
+                    </div>
+                    <div class="nav-item">
+
+                        <form method="post" action="auth/logout">
+                            <AntiforgeryToken />
+
+                            <button type="submit" class="btn-sair">
+                                Sair
+                            </button>
+                        </form>
+
+                    </div>
+
+                </Authorized>
+
+            </AuthorizeView>
+
+        </nav>
+
+    </div>
+
+
+    <div class="sidebar-footer">
+
+        <span>DESENVOLVIDO POR</span>
+
+        <strong>BSC TEAM FIELD</strong>
+
+        <small>Controle de Ativos • TI</small>
+
+    </div>
+
+</div>

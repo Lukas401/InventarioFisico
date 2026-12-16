@@ -1,0 +1,322 @@
+﻿@page "/consulta"
+
+@attribute [Authorize]
+@using ClosedXML.Excel
+@using Microsoft.JSInterop
+@using System.IO
+@inject IJSRuntime JS
+@inject NavigationManager Navigation
+@using NovoControle.Components.Models
+@using NovoControle.Services
+@using Microsoft.AspNetCore.Authorization
+
+@inject MaquinaService MaquinaService
+
+<MudText Typo="Typo.h4" Class="mb-4">
+    Consultar Equipamentos
+</MudText>
+
+<MudTextField Label="Pesquisar"
+              Immediate="true"
+              @bind-Value="filtro"
+              Class="mb-4" />
+
+              <div class="filtros-tipo">
+<MudButtonGroup Color="Color.Primary"
+                Variant="Variant.Outlined">
+
+    <MudButton OnClick="@(() => FiltrarTipo(""))">
+        Todos
+    </MudButton>
+
+    <MudButton OnClick="@(() => FiltrarTipo("Desktop"))">
+        Desktop
+    </MudButton>
+
+    <MudButton OnClick="@(() => FiltrarTipo("Notebook"))">
+        Notebook
+    </MudButton>
+
+    <MudButton OnClick="@(() => FiltrarTipo("ThinClient"))">
+        Thin Client
+    </MudButton>
+
+</MudButtonGroup>
+
+<div class="tabela-responsiva">
+   
+    </div>
+<MudButton Color="Color.Success"
+           Variant="Variant.Filled"
+           StartIcon="@Icons.Material.Filled.FileDownload"
+           OnClick="ExportarExcel"
+           Class="mt-3 mb-4">
+
+    Exportar Excel
+
+</MudButton>
+
+<MudTable Items="@maquinasFiltradas"
+          Hover="true"
+          Striped="true"
+          Dense="true">
+
+    <HeaderContent>
+
+        <MudTh>Patrimônio</MudTh>
+        <MudTh>Hostname</MudTh>
+        <MudTh>ServiceTag</MudTh>
+        <MudTh>Usuário</MudTh>
+        <MudTh>Setor</MudTh>
+        <MudTh>Tipo</MudTh>
+        <MudTh>Modelo</MudTh>
+        <MudTh>Uindade</MudTh>
+        @*<MudTh>Analista</MudTh> *@
+        <MudTh>Monitores</MudTh>
+        <MudTh>Observação</MudTh>
+        <MudTh>Acessórios</MudTh>
+        <MudTh>Status</MudTh>
+        <MudTh>Ações</MudTh>
+
+
+    </HeaderContent>
+
+
+    <RowTemplate>
+
+        <MudTd>@context.Patrimonio</MudTd>
+        <MudTd>@context.Hostname</MudTd>
+        <MudTd>@context.ServiceTag</MudTd>
+        <MudTd>@context.Usuario</MudTd>
+        <MudTd>@context.Setor</MudTd>
+        <MudTd>@context.Tipo</MudTd>
+        <MudTd>@context.Modelo</MudTd>
+        <MudTd>@context.Unidade</MudTd>
+        <MudTd>@context.QuantidadeMonitores</MudTd>
+        @*@<MudTd>@context.Analista</MudTd>*@
+
+        <MudTd>
+
+            @(string.IsNullOrWhiteSpace(context.Observacao)
+                        ? "-"
+                        : context.Observacao.Length > 30
+                        ? context.Observacao.Substring(0, 30) + "..."
+                        : context.Observacao)
+
+        </MudTd>
+
+        <MudTd>
+            @(string.IsNullOrWhiteSpace(context.Acessorios)
+                        ? "-"
+                        : context.Acessorios)
+        </MudTd>
+
+        <MudTd>
+
+            @if (context.Ativo)
+            {
+                <MudChip T="string" Color="Color.Success">
+                    Ativo
+                </MudChip>
+            }
+            else
+            {
+                <MudChip T="string" Color="Color.Error">
+                    Inativo
+                </MudChip>
+            }
+
+        </MudTd>
+
+        <MudTd>
+
+            <MudIconButton Icon="@Icons.Material.Filled.Edit"
+                           Color="Color.Primary"
+                           OnClick="@(() => Editar(context.Id))" />
+
+            <MudIconButton Icon="@Icons.Material.Filled.Block"
+                           Color="Color.Error"
+                           OnClick="@(() => Inativar(context.Id))" />
+
+        </MudTd>
+
+    </RowTemplate>
+
+</MudTable>
+
+</div>
+
+
+@code {
+
+    private List<Maquina> maquinas = new();
+
+    protected override async Task OnParametersSetAsync()
+    {
+        maquinas = await MaquinaService.ObterTodas();
+    }
+
+
+    // private void LimparFiltros()
+    // {
+    //     filtroPatrimonio = "";
+    //     filtroHostname = "";
+    //     filtroUsuario = "";
+    //     filtroTipo = "";
+    //     filtroSetor = "";
+    //     filtroUnidade = "";
+    //     filtroAtivo = null;
+    // }
+    private string filtro = "";
+    private string filtroTipo = "";
+
+
+    // private IEnumerable<Maquina> maquinasFiltradas =>
+    // maquinas.Where(x =>
+    //     string.IsNullOrWhiteSpace(filtro)
+    //     || x.Patrimonio.Contains(filtro, StringComparison.OrdinalIgnoreCase)
+
+    private IEnumerable<Maquina> maquinasFiltradas =>
+    maquinas.Where(x =>
+
+        (
+            string.IsNullOrWhiteSpace(filtro)
+            || x.Patrimonio.Contains(filtro, StringComparison.OrdinalIgnoreCase)
+            || (x.Hostname?.Contains(filtro, StringComparison.OrdinalIgnoreCase) ?? false)
+            || x.Usuario.Contains(filtro, StringComparison.OrdinalIgnoreCase)
+            || x.Setor.Contains(filtro, StringComparison.OrdinalIgnoreCase)
+            || x.Unidade.Contains(filtro, StringComparison.OrdinalIgnoreCase)
+        )
+
+        &&
+
+        (
+            string.IsNullOrWhiteSpace(filtroTipo)
+            || x.Tipo == filtroTipo
+        )
+
+    );
+
+    private void FiltrarTipo(string tipo)
+    {
+        filtroTipo = tipo;
+    }
+
+    private void Editar(int id)
+    {
+        Navigation.NavigateTo($"./cadastro/{id}");
+    }
+
+    private async Task Inativar(int id)
+    {
+        await MaquinaService.Inativar(id);
+
+        maquinas = await MaquinaService.ObterTodas();
+    }
+
+    private async Task ExportarExcel()
+    {
+        var lista = maquinasFiltradas.ToList();
+
+        using var workbook = new XLWorkbook();
+
+        var planilha = workbook.Worksheets.Add("Inventário");
+
+        string[] colunas =
+        {
+        "Patrimônio",
+        "Hostname",
+        "Service Tag",
+        "Usuário",
+        "Setor",
+        "Tipo",
+        "Modelo",
+        "Unidade",
+        "Analista",
+        "Acessórios",
+        "Monitores",
+        "Observação",
+        "Status",
+        "Data Cadastro"
+    };
+
+        for (int i = 0; i < colunas.Length; i++)
+        {
+            planilha.Cell(1, i + 1).Value = colunas[i];
+        }
+
+        
+        int linha = 2;
+
+        foreach (var maquina in lista)
+        {
+            planilha.Cell(linha, 1).Value = maquina.Patrimonio;
+            planilha.Cell(linha, 2).Value = maquina.Hostname;
+            planilha.Cell(linha, 3).Value = maquina.ServiceTag;
+            planilha.Cell(linha, 4).Value = maquina.Usuario;
+            planilha.Cell(linha, 5).Value = maquina.Setor;
+            planilha.Cell(linha, 6).Value = maquina.Tipo;
+            planilha.Cell(linha, 7).Value = maquina.Modelo;
+            planilha.Cell(linha, 8).Value = maquina.Unidade;
+            planilha.Cell(linha, 9).Value = maquina.Analista;
+            planilha.Cell(linha, 10).Value = maquina.Acessorios;
+            planilha.Cell(linha, 11).Value = maquina.QuantidadeMonitores;
+            planilha.Cell(linha, 12).Value = maquina.Observacao;
+            planilha.Cell(linha, 13).Value =
+                maquina.Ativo ? "Ativo" : "Inativo";
+
+            planilha.Cell(linha, 14).Value =
+                maquina.DataCadastro;
+
+            linha++;
+        }
+
+        // Formatação
+        var cabecalho = planilha.Range(1, 1, 1, colunas.Length);
+
+        cabecalho.Style.Fill.BackgroundColor =
+            XLColor.FromHtml("#0054A6");
+
+        cabecalho.Style.Font.FontColor = XLColor.White;
+        cabecalho.Style.Font.Bold = true;
+
+        planilha.Column(14).Style.DateFormat.Format = "dd/MM/yyyy";
+
+        planilha.Columns().AdjustToContents();
+
+        planilha.SheetView.FreezeRows(1);
+
+        planilha.Range(1, 1, Math.Max(1, linha - 1), colunas.Length)
+            .SetAutoFilter();
+
+        // Gerar arquivo em memória
+        using var stream = new MemoryStream();
+
+        workbook.SaveAs(stream);
+
+        stream.Position = 0;
+
+        using var referencia =
+            new DotNetStreamReference(stream);
+
+        var modulo = await JS.InvokeAsync<IJSObjectReference>(
+            "import", "./js/download.js");
+
+        try
+        {
+            await modulo.InvokeVoidAsync(
+                "baixarArquivo",
+                $"Inventario_BSC_{DateTime.Now:yyyyMMdd_HHmmss}.xlsx",
+                referencia);
+        }
+        finally
+        {
+            await modulo.DisposeAsync();
+        }
+    }
+
+
+}
+
+
+

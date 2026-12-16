@@ -1,0 +1,238 @@
+/* ========================================
+   ESTRUTURA DO MENU
+======================================== */
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    position: relative;
+}
+
+/* ========================================
+   LOGO E TITULO
+======================================== */
+
+.sidebar-header {
+    background: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom: 3px solid #7CB342;
+    flex-shrink: 0;
+}
+
+.logo-bracell {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+}
+
+.titulo-sistema {
+    color: #0054A6;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+}
+
+/* ========================================
+   NAVEGACAO
+======================================== */
+
+.nav-scrollable {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 20px 12px;
+}
+
+.nav-item {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+    .nav-item ::deep a {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 46px;
+        padding: 12px 16px;
+        border-radius: 8px;
+        color: white !important;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background-color 0.2s ease;
+    }
+
+        .nav-item ::deep a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            color: white !important;
+        }
+
+        .nav-item ::deep a.active {
+            background: rgba(255, 255, 255, 0.25) !important;
+            color: white !important;
+            font-weight: 700;
+            border-left: 4px solid #7DBA3A;
+        }
+
+/* ========================================
+   RODAPE
+======================================== */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 12px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    flex-shrink: 0;
+}
+
+    .sidebar-footer span {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        opacity: 0.85;
+    }
+
+    .sidebar-footer strong {
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .sidebar-footer small {
+        font-size: 0.65rem;
+        opacity: 0.8;
+    }
+
+/* ========================================
+   BOTAO MOBILE
+======================================== */
+
+.navbar-toggler {
+    display: none;
+    appearance: none;
+    width: 42px;
+    height: 38px;
+    position: absolute;
+    top: 18px;
+    right: 12px;
+    cursor: pointer;
+    border: 1px solid rgba(0, 84, 166, 0.25);
+    border-radius: 6px;
+    background-color: white;
+    background-image: linear-gradient(#0054A6, #0054A6), linear-gradient(#0054A6, #0054A6), linear-gradient(#0054A6, #0054A6);
+    background-size: 22px 2px, 22px 2px, 22px 2px;
+    background-position: center 11px, center 18px, center 25px;
+    background-repeat: no-repeat;
+}
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 640px) {
+
+    .menu-container {
+        height: auto;
+        min-height: 0;
+    }
+
+    .sidebar-header {
+        padding: 12px 60px 12px 15px;
+        min-height: 85px;
+    }
+
+    .logo-bracell {
+        width: 105px;
+    }
+
+    .titulo-sistema {
+        font-size: 0.85rem;
+        margin-top: 5px;
+    }
+
+    .navbar-toggler {
+        display: block;
+    }
+
+    .nav-scrollable {
+        display: none;
+        flex: none;
+        height: auto;
+        max-height: 45vh;
+        overflow-y: auto;
+        padding: 10px;
+    }
+
+    .navbar-toggler:checked ~ .nav-scrollable {
+        display: block;
+    }
+
+    .nav-item {
+        margin-bottom: 4px;
+    }
+
+        .nav-item ::deep a {
+            min-height: 44px;
+            padding: 10px 14px;
+        }
+
+    .sidebar-footer {
+        margin-top: 0;
+        padding: 8px;
+        gap: 2px;
+    }
+
+        .sidebar-footer span {
+            font-size: 0.6rem;
+        }
+
+        .sidebar-footer strong {
+            font-size: 0.7rem;
+        }
+
+        .sidebar-footer small {
+            font-size: 0.6rem;
+        }
+}
+
+
+/* BOTÃO SAIR */
+
+.btn-sair {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.2s ease;
+}
+
+    .btn-sair:hover {
+        background: rgba(255, 255, 255, 0.15);
+        color: white;
+    }
+
+    .btn-sair:focus-visible {
+        outline: 2px solid white;
+        outline-offset: 2px;
+    }

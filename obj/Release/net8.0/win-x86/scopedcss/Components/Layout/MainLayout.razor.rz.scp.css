@@ -1,0 +1,134 @@
+/* ========================================
+   ESTRUTURA PRINCIPAL
+======================================== */
+
+.page[b-rey4sd937f] {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main[b-rey4sd937f] {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ========================================
+   SIDEBAR BRACELL
+======================================== */
+
+.sidebar[b-rey4sd937f] {
+    background: linear-gradient( 180deg, #0054A6 0%, #0072BC 50%, #7DBA3A 100% );
+    min-width: 0;
+}
+
+    /* Permite que o NavMenu ocupe a sidebar */
+    .sidebar[b-rey4sd937f]  .menu-container {
+        width: 100%;
+    }
+
+/* ========================================
+   CONTEUDO
+======================================== */
+
+article.content[b-rey4sd937f] {
+    padding: 24px;
+    min-width: 0;
+}
+
+/* ========================================
+   COMPUTADOR
+======================================== */
+
+@media (min-width: 641px) {
+
+    .page[b-rey4sd937f] {
+        flex-direction: row;
+    }
+
+    .sidebar[b-rey4sd937f] {
+        width: 250px;
+        height: 100vh;
+        position: sticky;
+        top: 0;
+        flex-shrink: 0;
+    }
+
+    main[b-rey4sd937f] {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .sidebar[b-rey4sd937f]  .menu-container {
+        height: 100%;
+    }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (min-width: 641px) and (max-width: 1024px) {
+
+    .sidebar[b-rey4sd937f] {
+        width: 210px;
+    }
+
+    article.content[b-rey4sd937f] {
+        padding: 16px;
+    }
+}
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 640px) {
+
+    .page[b-rey4sd937f] {
+        flex-direction: column;
+    }
+
+    .sidebar[b-rey4sd937f] {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        position: relative;
+    }
+
+    main[b-rey4sd937f] {
+        width: 100%;
+        min-width: 0;
+    }
+
+    article.content[b-rey4sd937f] {
+        padding: 12px;
+    }
+
+    .sidebar[b-rey4sd937f]  .menu-container {
+        height: auto;
+    }
+}
+
+/* ========================================
+   MENSAGEM DE ERRO BLAZOR
+======================================== */
+
+#blazor-error-ui[b-rey4sd937f] {
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss[b-rey4sd937f] {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+    }

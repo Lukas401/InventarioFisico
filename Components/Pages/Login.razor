@@ -1,0 +1,69 @@
+﻿@page "/login"
+
+@using Microsoft.AspNetCore.Components.Forms
+@inject NavigationManager Navigation
+
+<MudContainer MaxWidth="MaxWidth.Small" Class="mt-8">
+
+    <MudPaper Class="pa-6" Elevation="4">
+
+        <MudText Typo="Typo.h4"
+                 Align="Align.Center"
+                 Color="Color.Primary">
+            Controle de Ativos
+        </MudText>
+
+        <MudText Typo="Typo.subtitle2"
+                 Align="Align.Center"
+                 Class="mb-6">
+            TEAM FIELD
+        </MudText>
+
+        @if (ErroLogin)
+        {
+            <MudAlert Severity="Severity.Error" Class="mb-4">
+                Usuário ou senha incorretos.
+            </MudAlert>
+        }
+
+        <form method="post"
+              action="auth/login">
+
+            <AntiforgeryToken />
+
+            <MudTextField T="string"
+                          Label="Usuário"
+                          Name="usuario"
+                          Variant="Variant.Outlined"
+                          Required="true"
+                          Class="mb-3" />
+
+            <MudTextField T="string"
+                          Label="Senha"
+                          Name="senha"
+                          InputType="InputType.Password"
+                          Variant="Variant.Outlined"
+                          Required="true"
+                          Class="mb-4" />
+
+            <MudButton ButtonType="ButtonType.Submit"
+                       Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       FullWidth="true">
+
+                Entrar
+
+            </MudButton>
+
+        </form>
+
+    </MudPaper>
+
+</MudContainer>
+
+@code {
+    [SupplyParameterFromQuery(Name = "erro")]
+    public int? Erro { get; set; }
+
+    private bool ErroLogin => Erro == 1;
+}

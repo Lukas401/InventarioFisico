@@ -1,0 +1,374 @@
+/* _content/NovoControle/Components/Layout/MainLayout.razor.rz.scp.css */
+/* ========================================
+   ESTRUTURA PRINCIPAL
+======================================== */
+
+.page[b-rey4sd937f] {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main[b-rey4sd937f] {
+    flex: 1;
+    min-width: 0;
+}
+
+/* ========================================
+   SIDEBAR BRACELL
+======================================== */
+
+.sidebar[b-rey4sd937f] {
+    background: linear-gradient( 180deg, #0054A6 0%, #0072BC 50%, #7DBA3A 100% );
+    min-width: 0;
+}
+
+    /* Permite que o NavMenu ocupe a sidebar */
+    .sidebar[b-rey4sd937f]  .menu-container {
+        width: 100%;
+    }
+
+/* ========================================
+   CONTEUDO
+======================================== */
+
+article.content[b-rey4sd937f] {
+    padding: 24px;
+    min-width: 0;
+}
+
+/* ========================================
+   COMPUTADOR
+======================================== */
+
+@media (min-width: 641px) {
+
+    .page[b-rey4sd937f] {
+        flex-direction: row;
+    }
+
+    .sidebar[b-rey4sd937f] {
+        width: 250px;
+        height: 100vh;
+        position: sticky;
+        top: 0;
+        flex-shrink: 0;
+    }
+
+    main[b-rey4sd937f] {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .sidebar[b-rey4sd937f]  .menu-container {
+        height: 100%;
+    }
+}
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (min-width: 641px) and (max-width: 1024px) {
+
+    .sidebar[b-rey4sd937f] {
+        width: 210px;
+    }
+
+    article.content[b-rey4sd937f] {
+        padding: 16px;
+    }
+}
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 640px) {
+
+    .page[b-rey4sd937f] {
+        flex-direction: column;
+    }
+
+    .sidebar[b-rey4sd937f] {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        position: relative;
+    }
+
+    main[b-rey4sd937f] {
+        width: 100%;
+        min-width: 0;
+    }
+
+    article.content[b-rey4sd937f] {
+        padding: 12px;
+    }
+
+    .sidebar[b-rey4sd937f]  .menu-container {
+        height: auto;
+    }
+}
+
+/* ========================================
+   MENSAGEM DE ERRO BLAZOR
+======================================== */
+
+#blazor-error-ui[b-rey4sd937f] {
+    background: lightyellow;
+    bottom: 0;
+    box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.2);
+    display: none;
+    left: 0;
+    padding: 0.6rem 1.25rem;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+    #blazor-error-ui .dismiss[b-rey4sd937f] {
+        cursor: pointer;
+        position: absolute;
+        right: 0.75rem;
+    }
+/* _content/NovoControle/Components/Layout/NavMenu.razor.rz.scp.css */
+/* ========================================
+   ESTRUTURA DO MENU
+======================================== */
+
+.menu-container[b-2oxv7dj99p] {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    position: relative;
+}
+
+/* ========================================
+   LOGO E TITULO
+======================================== */
+
+.sidebar-header[b-2oxv7dj99p] {
+    background: white;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom: 3px solid #7CB342;
+    flex-shrink: 0;
+}
+
+.logo-bracell[b-2oxv7dj99p] {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+}
+
+.titulo-sistema[b-2oxv7dj99p] {
+    color: #0054A6;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+}
+
+/* ========================================
+   NAVEGACAO
+======================================== */
+
+.nav-scrollable[b-2oxv7dj99p] {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 20px 12px;
+}
+
+.nav-item[b-2oxv7dj99p] {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+    .nav-item[b-2oxv7dj99p]  a {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 46px;
+        padding: 12px 16px;
+        border-radius: 8px;
+        color: white !important;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background-color 0.2s ease;
+    }
+
+        .nav-item[b-2oxv7dj99p]  a:hover {
+            background: rgba(255, 255, 255, 0.15);
+            color: white !important;
+        }
+
+        .nav-item[b-2oxv7dj99p]  a.active {
+            background: rgba(255, 255, 255, 0.25) !important;
+            color: white !important;
+            font-weight: 700;
+            border-left: 4px solid #7DBA3A;
+        }
+
+/* ========================================
+   RODAPE
+======================================== */
+
+.sidebar-footer[b-2oxv7dj99p] {
+    margin-top: auto;
+    padding: 12px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    flex-shrink: 0;
+}
+
+    .sidebar-footer span[b-2oxv7dj99p] {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        opacity: 0.85;
+    }
+
+    .sidebar-footer strong[b-2oxv7dj99p] {
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .sidebar-footer small[b-2oxv7dj99p] {
+        font-size: 0.65rem;
+        opacity: 0.8;
+    }
+
+/* ========================================
+   BOTAO MOBILE
+======================================== */
+
+.navbar-toggler[b-2oxv7dj99p] {
+    display: none;
+    appearance: none;
+    width: 42px;
+    height: 38px;
+    position: absolute;
+    top: 18px;
+    right: 12px;
+    cursor: pointer;
+    border: 1px solid rgba(0, 84, 166, 0.25);
+    border-radius: 6px;
+    background-color: white;
+    background-image: linear-gradient(#0054A6, #0054A6), linear-gradient(#0054A6, #0054A6), linear-gradient(#0054A6, #0054A6);
+    background-size: 22px 2px, 22px 2px, 22px 2px;
+    background-position: center 11px, center 18px, center 25px;
+    background-repeat: no-repeat;
+}
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 640px) {
+
+    .menu-container[b-2oxv7dj99p] {
+        height: auto;
+        min-height: 0;
+    }
+
+    .sidebar-header[b-2oxv7dj99p] {
+        padding: 12px 60px 12px 15px;
+        min-height: 85px;
+    }
+
+    .logo-bracell[b-2oxv7dj99p] {
+        width: 105px;
+    }
+
+    .titulo-sistema[b-2oxv7dj99p] {
+        font-size: 0.85rem;
+        margin-top: 5px;
+    }
+
+    .navbar-toggler[b-2oxv7dj99p] {
+        display: block;
+    }
+
+    .nav-scrollable[b-2oxv7dj99p] {
+        display: none;
+        flex: none;
+        height: auto;
+        max-height: 45vh;
+        overflow-y: auto;
+        padding: 10px;
+    }
+
+    .navbar-toggler:checked ~ .nav-scrollable[b-2oxv7dj99p] {
+        display: block;
+    }
+
+    .nav-item[b-2oxv7dj99p] {
+        margin-bottom: 4px;
+    }
+
+        .nav-item[b-2oxv7dj99p]  a {
+            min-height: 44px;
+            padding: 10px 14px;
+        }
+
+    .sidebar-footer[b-2oxv7dj99p] {
+        margin-top: 0;
+        padding: 8px;
+        gap: 2px;
+    }
+
+        .sidebar-footer span[b-2oxv7dj99p] {
+            font-size: 0.6rem;
+        }
+
+        .sidebar-footer strong[b-2oxv7dj99p] {
+            font-size: 0.7rem;
+        }
+
+        .sidebar-footer small[b-2oxv7dj99p] {
+            font-size: 0.6rem;
+        }
+}
+
+
+/* BOT�O SAIR */
+
+.btn-sair[b-2oxv7dj99p] {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.2s ease;
+}
+
+    .btn-sair:hover[b-2oxv7dj99p] {
+        background: rgba(255, 255, 255, 0.15);
+        color: white;
+    }
+
+    .btn-sair:focus-visible[b-2oxv7dj99p] {
+        outline: 2px solid white;
+        outline-offset: 2px;
+    }

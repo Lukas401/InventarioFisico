@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Lukas\\NovoControle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\pages\\consulta.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\pages\\consulta.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\pages\\cadastro.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\pages\\cadastro.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\novocontrole.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:novocontrole.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\migrations\\20261126141431_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:migrations\\20261126141431_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\migrations\\20261214191617_addquantidademonitores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:migrations\\20261214191617_addquantidademonitores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\wwwroot\\js\\download.js||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:wwwroot\\js\\download.js||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\models\\maquina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\models\\maquina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\services\\maquinaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:services\\maquinaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|e:\\lukas\\novocontrole\\wwwroot\\favicon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{6C7EB074-6AA2-4843-A21B-1E3DCAD7E469}|NovoControle.csproj|solutionrelative:wwwroot\\favicon.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 314,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Components\\App.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\App.razor",
+              "RelativeToolTip": "Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T14:27:51.845Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T13:03:31.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20261126141431_InitialCreate.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Migrations\\20261126141431_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261126141431_InitialCreate.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Migrations\\20261126141431_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20261126141431_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:09:19.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20261214191617_AddQuantidadeMonitores.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Migrations\\20261214191617_AddQuantidadeMonitores.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261214191617_AddQuantidadeMonitores.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Migrations\\20261214191617_AddQuantidadeMonitores.cs",
+              "RelativeToolTip": "Migrations\\20261214191617_AddQuantidadeMonitores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:16:17.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Components\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Components\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T13:26:40.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Consulta.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Pages\\Consulta.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Consulta.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Pages\\Consulta.razor*",
+              "RelativeToolTip": "Components\\Pages\\Consulta.razor*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T18:41:28.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cadastro.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Pages\\Cadastro.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Cadastro.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Pages\\Cadastro.razor",
+              "RelativeToolTip": "Components\\Pages\\Cadastro.razor",
+              "ViewState": "AgIAANUAAAAAAAAAAAAAAFMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T12:59:07.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Login.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Pages\\Login.razor",
+              "RelativeToolTip": "Components\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T11:46:28.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T13:03:28.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NovoControle.csproj",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\NovoControle.csproj",
+              "RelativeDocumentMoniker": "NovoControle.csproj",
+              "ToolTip": "E:\\Lukas\\NovoControle\\NovoControle.csproj",
+              "RelativeToolTip": "NovoControle.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-14T18:23:24.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "download.js",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\wwwroot\\JS\\download.js",
+              "RelativeDocumentMoniker": "wwwroot\\JS\\download.js",
+              "ToolTip": "E:\\Lukas\\NovoControle\\wwwroot\\JS\\download.js",
+              "RelativeToolTip": "wwwroot\\JS\\download.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-15T14:30:36.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Maquina.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Models\\Maquina.cs",
+              "RelativeDocumentMoniker": "Components\\Models\\Maquina.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Models\\Maquina.cs",
+              "RelativeToolTip": "Components\\Models\\Maquina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T18:16:10.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Components\\_Imports.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\_Imports.razor",
+              "RelativeToolTip": "Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T13:09:11.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Error.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Error.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "Components\\Pages\\Error.razor",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-14T17:30:11.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:20:39.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor.css",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAAOQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-04T13:11:40.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Components\\Routes.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Routes.razor",
+              "RelativeToolTip": "Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T13:09:13.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "Services\\LoginService.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Services\\LoginService.cs",
+              "RelativeToolTip": "Services\\LoginService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T11:34:34.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\Lukas\\NovoControle\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T10:40:53.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RedirectToLogin.razor",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\RedirectToLogin.razor",
+              "RelativeDocumentMoniker": "Components\\RedirectToLogin.razor",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\RedirectToLogin.razor",
+              "RelativeToolTip": "Components\\RedirectToLogin.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-15T12:06:36.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "app.css",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "wwwroot\\app.css",
+              "ToolTip": "E:\\Lukas\\NovoControle\\wwwroot\\app.css",
+              "RelativeToolTip": "wwwroot\\app.css",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-14T18:10:21.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAQwH4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-04T12:40:28.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MaquinaService.cs",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\Services\\MaquinaService.cs",
+              "RelativeDocumentMoniker": "Services\\MaquinaService.cs",
+              "ToolTip": "E:\\Lukas\\NovoControle\\Services\\MaquinaService.cs",
+              "RelativeToolTip": "Services\\MaquinaService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAvwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:09:36.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "favicon.png - PNG [32x32, 32 bit, PNG]",
+              "DocumentMoniker": "E:\\Lukas\\NovoControle\\wwwroot\\favicon.png",
+              "RelativeDocumentMoniker": "wwwroot\\favicon.png",
+              "ToolTip": "E:\\Lukas\\NovoControle\\wwwroot\\favicon.png - PNG [32x32, 32 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\favicon.png - PNG [32x32, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-14T18:10:23.004Z",
+              "EditorCaption": " - PNG [32x32, 32 bit, PNG]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
